@@ -96,4 +96,4 @@ nmap -sU 192.168.56.101
 ```
 ![](images/nmap_udp.png)
 
-![](image-1.png)
+![](images/wireshark_udp.png)
